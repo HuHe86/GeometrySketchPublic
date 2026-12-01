@@ -1,7 +1,7 @@
 # Versionshinweise
 
 ## Version 3.14.0
-- Das ist die vorerst letzte Version der "alten" App von GeometrySketch. Schau dir stattdessen die App "GeometrySketch - New" im Microsoft Store an unter https://apps.microsoft.com/detail/9pkzfj52rqdz?hl=de-DE&gl=DE
+- Das ist die vorerst letzte Version der "alten" App von GeometrySketch. Schau dir stattdessen die App "GeometrySketch - New" im Microsoft Store an unter https://apps.microsoft.com/detail/9pkzfj52rqdz?hl=de-DE&gl=DE.
 
 ## Version 3.14.0
 - Neuer Papiertyp "Lineatur" (liniertes Papier) hinzugefügt mit anpassbarem Zeilenabstand.
