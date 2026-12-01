@@ -1,4 +1,8 @@
 # Versionshinweise
+
+## Version 3.14.0
+- Das ist die vorerst letzte Version der "alten" App von GeometrySketch. Schau dir stattdessen die App "GeometrySketch - New" im Microsoft Store an unter https://apps.microsoft.com/detail/9pkzfj52rqdz?hl=de-DE&gl=DE
+
 ## Version 3.14.0
 - Neuer Papiertyp "Lineatur" (liniertes Papier) hinzugefügt mit anpassbarem Zeilenabstand.
 - Verbesserte Raster-Ausrichtung: Konstruktionswerkzeuge (Zirkel, Parabel) berücksichtigen jetzt den gewählten Papiertyp.
@@ -231,4 +235,4 @@
 - letzten Strich löschen und wiederherstellen sind nun richtiges Rückgängigmachen bzw. Wiederherstellen
 - Codeoptimierung wurde fortgesetzt
 
-*Aktualisiert am 15.12.2025*
+*Aktualisiert am 01.12.2026*
