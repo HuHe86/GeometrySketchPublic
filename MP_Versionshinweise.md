@@ -1,6 +1,6 @@
 # Versionshinweise
 
-*Aktualisiert am 17.11.2026*
+*Aktualisiert am 09.12.2026*
 
 ## Roadmap
 - Verbesserung PalmRejection
@@ -9,6 +9,11 @@
 - Vollbildmodus (ohne Menüband)
 - Microssymbolleiste für Elementmodus, Verschiebemodus usw.
 
+## Version 0.0.23 (in Entwicklung)
+- Verbesserungen des Texteditors, v. a. beim Einfügen von Text aus der Zwischenablage
+- Fehlerbehebungen bei der Kritzelgeste zum Löschen
+- Menüband anpassbar
+- Funktionstasten zum Wählen der Linienwerkzeuge
 
 ## Version 0.0.9, Version 0.0.10, Version 0.0.11
 - Durchstreichen zum Löschen
