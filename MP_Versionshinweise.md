@@ -9,7 +9,7 @@
 - Vollbildmodus (ohne Menüband)
 - Microssymbolleiste für Elementmodus, Verschiebemodus usw.
 
-## Version 0.0.23 (in Entwicklung)
+## Version 0.0.12 (in Entwicklung)
 - Verbesserungen des Texteditors, v. a. beim Einfügen von Text aus der Zwischenablage
 - Fehlerbehebungen bei der Kritzelgeste zum Löschen
 - Menüband anpassbar
