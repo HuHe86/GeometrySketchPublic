@@ -1,6 +1,6 @@
 # Release Notes
 
-*Updated on 11/17/2026*
+*Updated on 12/09/2026*
 
 ## Roadmap
 - Improvement of palm rejection
@@ -9,6 +9,12 @@
 - Full-screen mode (without ribbon)
 - Mini toolbar for element mode, move mode, etc.
 
+## Version 0.0.12 (in development)
+- Improvements to the text editor, especially when pasting text from the clipboard
+- Bug fixes for the scribble gesture to delete
+- Ribbon can be customized
+- Function keys to select line tools
+- 
 ## Version 0.0.9, Version 0.0.10, Version 0.0.11
 - Strikethrough for deletion
 - Hold end of stroke for shapes and straight lines
