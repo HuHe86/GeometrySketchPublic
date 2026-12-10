@@ -1,19 +1,19 @@
 # Versionshinweise
 
-*Aktualisiert am 09.12.2026*
+*Aktualisiert am 10.12.2026*
 
 ## Roadmap
 - Verbesserung PalmRejection
 - Präsentationsmodus
 - Kollaboratives Zusammenarbeiten
-- Vollbildmodus (ohne Menüband)
-- Microssymbolleiste für Elementmodus, Verschiebemodus usw.
 
 ## Version 0.0.12 (in Entwicklung)
-- Verbesserungen des Texteditors, v. a. beim Einfügen von Text aus der Zwischenablage
+- Verbesserter Texteditor, insbesondere beim Einfügen aus der Zwischenablage
 - Fehlerbehebungen bei der Kritzelgeste zum Löschen
-- Menüband anpassbar
-- Funktionstasten zum Wählen der Linienwerkzeuge
+- Vollständig anpassbare Benutzeroberfläche mit Drag & Drop für Menüleiste, Zeichenfläche und Schnellzugriffsleiste
+- Neue Schnellzugriffsleiste
+- Ausblendbare Menüleiste
+- Funktionstasten für die schnelle Auswahl von Linienwerkzeugen hinzugefügt
 
 ## Version 0.0.9, Version 0.0.10, Version 0.0.11
 - Durchstreichen zum Löschen
