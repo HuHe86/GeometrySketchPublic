@@ -1,20 +1,20 @@
 # Release Notes
 
-*Updated on 12/09/2026*
+*Updated on 12/10/2026*
 
 ## Roadmap
-- Improvement of palm rejection
+- Improved palm rejection
 - Presentation mode
-- Collaborative working
-- Full-screen mode (without ribbon)
-- Mini toolbar for element mode, move mode, etc.
+- Real-time collaboration
 
 ## Version 0.0.12 (in development)
-- Improvements to the text editor, especially when pasting text from the clipboard
-- Bug fixes for the scribble gesture to delete
-- Ribbon can be customized
-- Function keys to select line tools
-- 
+- Improved text editor, especially when pasting content from the clipboard
+- Fixed issues with the scribble-to-erase gesture
+- Fully customizable user interface with drag-and-drop support for the toolbar, canvas, and quick access bar
+- Added a new Quick Access Bar
+- Toolbar can now be hidden
+- Added function key shortcuts for quick selection of line tools
+
 ## Version 0.0.9, Version 0.0.10, Version 0.0.11
 - Strikethrough for deletion
 - Hold end of stroke for shapes and straight lines
