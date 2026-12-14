@@ -8,7 +8,7 @@
 - Präsentationsmodus
 - Kollaboratives Zusammenarbeiten
 
-## Version 0.0.12 (in Entwicklung)
+## Version 0.0.12
 - Verbesserter Texteditor, insbesondere beim Einfügen aus der Zwischenablage
 - Fehlerbehebungen bei der Kritzelgeste zum Löschen
 - Vollständig anpassbare Benutzeroberfläche mit Drag & Drop für Menüleiste, Zeichenfläche und Schnellzugriffsleiste
