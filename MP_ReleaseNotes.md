@@ -8,7 +8,7 @@
 - Presentation mode
 - Real-time collaboration
 
-## Version 0.0.12 (in development)
+## Version 0.0.12
 - Improved text editor, especially when pasting content from the clipboard
 - Fixed issues with the scribble-to-erase gesture
 - Fully customizable user interface with drag-and-drop support for the toolbar, canvas, and quick access bar
