@@ -1,8 +1,9 @@
 # Versionshinweise
 
-*Aktualisiert am 10.12.2026*
+*Aktualisiert am 14.12.2026*
 
 ## Roadmap
+- Vereinfachtes Geodreieck
 - Verbesserung PalmRejection
 - Präsentationsmodus
 - Kollaboratives Zusammenarbeiten
