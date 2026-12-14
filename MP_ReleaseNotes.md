@@ -1,8 +1,9 @@
 # Release Notes
 
-*Updated on 12/10/2026*
+*Updated on 12/14/2026*
 
 ## Roadmap
+- Simplified set square
 - Improved palm rejection
 - Presentation mode
 - Real-time collaboration
