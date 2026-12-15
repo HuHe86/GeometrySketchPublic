@@ -1,12 +1,15 @@
 # Release Notes
 
-*Updated on 12/14/2026*
+*Updated on 12/15/2026*
 
 ## Roadmap
 - Simplified set square
 - Improved palm rejection
 - Presentation mode
 - Real-time collaboration
+
+## Version 0.0.13 (Android only)
+- Fixed the top menu bar
 
 ## Version 0.0.12
 - Improved text editor, especially when pasting content from the clipboard
