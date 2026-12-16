@@ -1,6 +1,6 @@
 # Privacy Notice for GeometrySketch
 
-*Last updated: 7 October 2026*
+*Last updated: 16 December 2026*
 
 This privacy notice explains which data is processed when you use GeometrySketch, make in-app purchases or subscribe, and obtain a school license.
 
@@ -40,7 +40,8 @@ Depending on how you use the app, it stores or processes, in particular:
 - app settings, such as language and display preferences;
 - information about selected files and storage locations;
 - generated export files, such as PDF and image files;
-- purchase and license information used to unlock paid features.
+- purchase and license information used to unlock paid features;
+- active usage time with a full version and information on whether and when a review request was last initiated.
 
 Documents may contain personal data if you enter or import such content. The app processes this content to provide the features you use.
 
@@ -92,6 +93,14 @@ The following privacy policies apply, in particular, to the platform providers' 
 - **Microsoft:** https://privacy.microsoft.com/en-us/privacystatement
 
 Store subscriptions are managed and canceled through the respective platform provider. Deleting the app or its local data does not automatically cancel a subscription.
+
+### Store Reviews
+
+You can voluntarily rate the app through the respective store. The app may ask users of a full version for a review after a certain amount of active use; you can also open the review option yourself through the feedback dialog. The respective store decides whether to display a review request.
+
+To manage and limit the frequency of automatic review requests, the app stores the accumulated active usage time with a full version, together with the status and time of the last initiated review request, locally in the app settings. Following an initiated request, another automatic request may be made no sooner than 180 days later. This information is not transmitted to the store as part of the review request or to the provider's own servers. It generally remains stored until the app's data is deleted and may be included in device backups. To the extent that this processing concerns personal data, it is based on Article 6(1)(f) GDPR; the legitimate interest is obtaining feedback on the app while limiting the frequency of repeated review requests.
+
+If you submit a review, the respective store processes, in particular, the star rating and any review text you enter, as well as store account information where applicable. Depending on the store and its settings, reviews may be published or made available to the provider through the store's administrative interface. The app does not receive feedback from the store on whether or what review you submitted. The respective store's privacy notice and functions govern the processing, publication, and deletion of the review.
 
 ## 6) School Licenses
 

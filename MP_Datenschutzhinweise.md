@@ -1,6 +1,6 @@
 # Datenschutzhinweise für GeometrySketch
 
-*Aktualisiert am: 07.10.2026*
+*Aktualisiert am: 16.12.2026*
 
 Diese Datenschutzhinweise erläutern, welche Daten bei der Nutzung von GeometrySketch, bei In-App-Käufen und Abonnements sowie beim Erwerb einer Schullizenz verarbeitet werden.
 
@@ -35,7 +35,8 @@ Abhängig von deiner Nutzung speichert oder verarbeitet die App insbesondere:
 -	App-Einstellungen, beispielsweise Sprache und Darstellungsoptionen;
 -	Angaben zu ausgewählten Dateien und Speicherorten;
 -	erzeugte Exportdateien, beispielsweise PDF- und Bilddateien;
--	Kauf- und Lizenzinformationen zur Freischaltung kostenpflichtiger Funktionen.
+-	Kauf- und Lizenzinformationen zur Freischaltung kostenpflichtiger Funktionen;
+-	die aktive Nutzungsdauer mit Vollversion sowie Angaben dazu, ob und wann zuletzt eine Bewertungsanfrage ausgelöst wurde.
 
 Dokumente können personenbezogene Daten enthalten, wenn du solche Inhalte eingibst oder importierst. Die App verarbeitet diese Inhalte zur Bereitstellung der von dir verwendeten Funktionen.
 
@@ -84,6 +85,14 @@ Für die eigenständige Verarbeitung durch die Plattformanbieter gelten insbeson
 -	**Microsoft:** https://privacy.microsoft.com/de-de/privacystatement
 
 Die Verwaltung und Kündigung von Store-Abonnements erfolgt über den jeweiligen Plattformanbieter. Das Löschen der App oder ihrer lokalen Daten beendet ein Abonnement nicht automatisch.
+
+### Store-Bewertungen
+
+Du kannst die App freiwillig über den jeweiligen Store bewerten. Die App kann Nutzer einer Vollversion nach einer gewissen aktiven Nutzungsdauer um eine Bewertung bitten; außerdem kannst du die Bewertung selbst über den Feedbackdialog öffnen. Ob eine Bewertungsanfrage angezeigt wird, entscheidet der jeweilige Store.
+
+Zur Steuerung und zeitlichen Begrenzung automatischer Bewertungsanfragen speichert die App die kumulierte aktive Nutzungsdauer mit Vollversion sowie den Status und den Zeitpunkt der letzten ausgelösten Bewertungsanfrage lokal in den App-Einstellungen. Nach einer ausgelösten Anfrage kann frühestens nach 180 Tagen erneut automatisch gefragt werden. Diese Angaben werden nicht zur Bewertungsanfrage an den Store oder an eigene Server des Anbieters übermittelt. Sie bleiben grundsätzlich bis zur Löschung der App-Daten gespeichert und können in Geräte-Backups enthalten sein. Soweit diese Verarbeitung personenbezogene Daten betrifft, erfolgt sie auf Grundlage von Art. 6 Abs. 1 Buchst. f DSGVO; das berechtigte Interesse besteht darin, Feedback zur App zu erhalten und wiederholte Bewertungsanfragen zeitlich zu begrenzen.
+
+Wenn du eine Bewertung abgibst, verarbeitet der jeweilige Store insbesondere die Sternebewertung und einen gegebenenfalls eingegebenen Rezensionstext sowie gegebenenfalls Angaben zu deinem Store-Konto. Bewertungen können je nach Store und Einstellung öffentlich erscheinen oder dem Anbieter über die Store-Verwaltung zugänglich sein. Die App erhält vom Store keine Rückmeldung darüber, ob oder welche Bewertung du abgegeben hast. Für die Verarbeitung, Veröffentlichung und Löschung der Bewertung gelten die Datenschutzhinweise und Funktionen des jeweiligen Stores.
 
 ## 6) Schullizenzen
 Schullizenzen werden außerhalb der In-App-Kaufsysteme direkt beim Anbieter angefragt und erworben.
