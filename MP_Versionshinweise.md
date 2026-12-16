@@ -1,12 +1,15 @@
 # Versionshinweise
 
-*Aktualisiert am 15.12.2026*
+*Aktualisiert am 16.12.2026*
 
 ## Roadmap
 - Vereinfachtes Geodreieck
 - Verbesserung PalmRejection
 - Präsentationsmodus
 - Kollaboratives Zusammenarbeiten
+
+## Version 0.0.14
+- App-Review-Service hinzugefügt
 
 ## Version 0.0.13 (Android only)
 - Fehlerbehebung der oberen Menüleiste
