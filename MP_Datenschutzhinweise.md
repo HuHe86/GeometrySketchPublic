@@ -36,7 +36,7 @@ Abhängig von deiner Nutzung speichert oder verarbeitet die App insbesondere:
 -	Angaben zu ausgewählten Dateien und Speicherorten;
 -	erzeugte Exportdateien, beispielsweise PDF- und Bilddateien;
 -	Kauf- und Lizenzinformationen zur Freischaltung kostenpflichtiger Funktionen;
--	die aktive Nutzungsdauer mit Vollversion sowie Angaben dazu, ob und wann zuletzt eine Bewertungsanfrage ausgelöst wurde.
+-	die aktive Nutzungsdauer mit Vollversion sowie Angaben zur Steuerung von Bewertungsanfragen, einschließlich des frühesten Zeitpunkts für eine erneute Anfrage.
 
 Dokumente können personenbezogene Daten enthalten, wenn du solche Inhalte eingibst oder importierst. Die App verarbeitet diese Inhalte zur Bereitstellung der von dir verwendeten Funktionen.
 
@@ -88,9 +88,9 @@ Die Verwaltung und Kündigung von Store-Abonnements erfolgt über den jeweiligen
 
 ### Store-Bewertungen
 
-Du kannst die App freiwillig über den jeweiligen Store bewerten. Die App kann Nutzer einer Vollversion nach einer gewissen aktiven Nutzungsdauer um eine Bewertung bitten; außerdem kannst du die Bewertung selbst über den Feedbackdialog öffnen. Ob eine Bewertungsanfrage angezeigt wird, entscheidet der jeweilige Store.
+Du kannst die App freiwillig über den jeweiligen Store bewerten. Die App kann Nutzer einer Vollversion nach einer gewissen aktiven Nutzungsdauer um eine Bewertung bitten; außerdem kannst du die Bewertung selbst über den Feedbackdialog öffnen. Bei der automatisischen Anfrage kannst du zwischen einer Store-Bewertung, Feedback per E-Mail und einer späteren Erinnerung wählen. Ob eine native Bewertungsanfrage angezeigt wird, entscheidet der jeweilige Store.
 
-Zur Steuerung und zeitlichen Begrenzung automatischer Bewertungsanfragen speichert die App die kumulierte aktive Nutzungsdauer mit Vollversion sowie den Status und den Zeitpunkt der letzten ausgelösten Bewertungsanfrage lokal in den App-Einstellungen. Nach einer ausgelösten Anfrage kann frühestens nach 180 Tagen erneut automatisch gefragt werden. Diese Angaben werden nicht zur Bewertungsanfrage an den Store oder an eigene Server des Anbieters übermittelt. Sie bleiben grundsätzlich bis zur Löschung der App-Daten gespeichert und können in Geräte-Backups enthalten sein. Soweit diese Verarbeitung personenbezogene Daten betrifft, erfolgt sie auf Grundlage von Art. 6 Abs. 1 Buchst. f DSGVO; das berechtigte Interesse besteht darin, Feedback zur App zu erhalten und wiederholte Bewertungsanfragen zeitlich zu begrenzen.
+Zur Steuerung und zeitlichen Begrenzung automatischer Bewertungsanfragen speichert die App die kumulierte aktive Nutzungsdauer mit Vollversion, den Status und den Zeitpunkt der letzten ausgelösten Bewertungsanfrage sowie gegebenenfalls den frühesten Zeitpunkt für eine erneute Anfrage lokal in den App-Einstellungen. Nach einer ausgelösten Anfrage oder der Auswahl von Feedback kann frühestens nach 180 Tagen erneut automatisch gefragt werden. Nach „Später“ oder dem Schließen des Auswahldialogs kann frühestens nach sieben Tagen erneut gefragt werden. Diese Angaben werden nicht zur Bewertungsanfrage an den Store oder an eigene Server des Anbieters übermittelt. Sie bleiben grundsätzlich bis zur Löschung der App-Daten gespeichert und können in Geräte-Backups enthalten sein. Soweit diese Verarbeitung personenbezogene Daten betrifft, erfolgt sie auf Grundlage von Art. 6 Abs. 1 Buchst. f DSGVO; das berechtigte Interesse besteht darin, Feedback zur App zu erhalten und wiederholte Bewertungsanfragen zeitlich zu begrenzen.
 
 Wenn du eine Bewertung abgibst, verarbeitet der jeweilige Store insbesondere die Sternebewertung und einen gegebenenfalls eingegebenen Rezensionstext sowie gegebenenfalls Angaben zu deinem Store-Konto. Bewertungen können je nach Store und Einstellung öffentlich erscheinen oder dem Anbieter über die Store-Verwaltung zugänglich sein. Die App erhält vom Store keine Rückmeldung darüber, ob oder welche Bewertung du abgegeben hast. Für die Verarbeitung, Veröffentlichung und Löschung der Bewertung gelten die Datenschutzhinweise und Funktionen des jeweiligen Stores.
 
