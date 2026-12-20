@@ -84,7 +84,9 @@ Within a session, the following data in particular is transmitted between the ho
 - the parts of the document shared by the host (folders, pages, strokes, text, images, and coordinate systems), including the original file names or file paths stored in image elements;
 - changes made by the person currently editing;
 - transient live information from the person currently editing: the stroke being drawn, shape previews, the laser pointer, the position and settings of construction tools, and the page currently displayed;
-- the display name, platform (for example, Android or Windows), role, and connection status of participants.
+- the display name, platform (for example, Android or Windows), role, and connection status of participants, as well as whether and since when they have raised their hand.
+
+Raised hands are visible to all participants in the session. They remain until the person lowers their hand, the host resets it, or the person leaves the session; they are not stored afterwards.
 
 Pages and folders that are not shared are not transmitted. Zoom and the visible area remain on each device.
 

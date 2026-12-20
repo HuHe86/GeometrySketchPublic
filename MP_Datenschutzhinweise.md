@@ -73,7 +73,9 @@ Innerhalb einer Sitzung werden zwischen Host und Teilnehmenden insbesondere übe
 -	die vom Host freigegebenen Teile des Dokuments (Ordner, Seiten, Striche, Texte, Bilder und Koordinatensysteme), einschließlich der in Bildelementen gespeicherten ursprünglichen Dateinamen beziehungsweise Dateipfade;
 -	Änderungen der jeweils bearbeitenden Person;
 -	flüchtige Live-Informationen der bearbeitenden Person: entstehender Strich, Formvorschau, Laserpointer, Lage und Einstellungen der Konstruktionswerkzeuge sowie die aktuell angezeigte Seite;
--	Anzeigename, Plattform (zum Beispiel Android oder Windows), Rolle und Verbindungsstatus der Teilnehmenden.
+-	Anzeigename, Plattform (zum Beispiel Android oder Windows), Rolle und Verbindungsstatus der Teilnehmenden sowie, ob und seit wann sie sich melden.
+
+Meldungen sind für alle Teilnehmenden der Sitzung sichtbar. Sie bleiben bestehen, bis die Person sie zurücknimmt, der Host sie zurücksetzt oder die Person die Sitzung verlässt; danach werden sie nicht gespeichert.
 
 Nicht freigegebene Seiten und Ordner werden nicht übertragen. Zoom und Bildausschnitt bleiben auf dem jeweiligen Gerät.
 
