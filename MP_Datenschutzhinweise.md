@@ -1,8 +1,8 @@
 # Datenschutzhinweise für GeometrySketch
 
-*Aktualisiert am: 16.12.2026*
+*Aktualisiert am: 20.12.2026*
 
-Diese Datenschutzhinweise erläutern, welche Daten bei der Nutzung von GeometrySketch, bei In-App-Käufen und Abonnements sowie beim Erwerb einer Schullizenz verarbeitet werden.
+Diese Datenschutzhinweise erläutern, welche Daten bei der Nutzung von GeometrySketch einschließlich der Live-Zusammenarbeit, bei In-App-Käufen und Abonnements sowie beim Erwerb einer Schullizenz verarbeitet werden.
 
 ## 1) Verantwortlicher und Kontakt
 Verantwortlich für die vom Anbieter von GeometrySketch veranlasste Datenverarbeitung ist:
@@ -21,10 +21,11 @@ GeometrySketch ist eine Zeichen- und Geometrie-App. Zeichnungen, Dokumente und E
 
 GeometrySketch benötigt kein eigenes Benutzerkonto beim App-Anbieter. Die App übermittelt Zeichnungen und Dokumente nicht automatisch an eigene Server des Anbieters. Es gibt keinen eigenen serverseitigen Dienst zur Synchronisierung dieser Inhalte oder zur Prüfung von Store-Käufen.
 
-Die App enthält keine eigenen Werbe-, Tracking- oder Analysefunktionen zur Übermittlung deines Nutzungsverhaltens an den Anbieter.
+Die App enthält keine eigenen Werbe-, Tracking- oder Analysefunktionen zur Übermittlung deines Nutzungsverhaltens an den Anbieter. Zu technischen Metriken, die Google ML Kit beim Scannen eines QR-Codes unter Android an Google sendet, siehe Abschnitt 5.
 
 Davon zu unterscheiden sind:
 -	die Kommunikation mit dem jeweiligen Store zur Abwicklung von Käufen und zur Prüfung von Berechtigungen;
+-	die von dir gestartete oder genutzte Live-Zusammenarbeit mit anderen Geräten im lokalen Netzwerk;
 -	von dir ausgewählte Speicher-, Backup- und Cloud-Dienste;
 -	von dir veranlasste Exporte, Freigaben und Supportanfragen;
 -	die eigenständige Verarbeitung durch Betriebssystem- und Store-Anbieter.
@@ -61,7 +62,60 @@ Insbesondere kann eine Speicherung in einem synchronisierten Ordner oder bei ein
 
 Für die weitere Verarbeitung gelten die Datenschutzhinweise der betreffenden Anbieter.
 
-## 5) In-App-Käufe und Abonnements
+## 5) Live-Zusammenarbeit im lokalen Netzwerk
+Mit der optionalen Live-Zusammenarbeit kannst du ein Dokument gemeinsam mit anderen Geräten in deinem lokalen Netzwerk bearbeiten. Die Funktion ist nur aktiv, wenn du eine Sitzung startest oder einer Sitzung beitrittst.
+
+### Direkte Verbindung ohne Server des Anbieters
+Die Geräte verbinden sich direkt über das lokale Netzwerk. Das Gerät, das die Sitzung startet („Host“), stellt dafür einen lokalen Netzwerkdienst bereit. Es wird weder ein Server des Anbieters noch ein Cloud-Dienst verwendet. Der Anbieter erhält keine Inhalte oder sonstigen Daten der Sitzung.
+
+### Übertragene Daten
+Innerhalb einer Sitzung werden zwischen Host und Teilnehmenden insbesondere übertragen:
+-	die vom Host freigegebenen Teile des Dokuments (Ordner, Seiten, Striche, Texte, Bilder und Koordinatensysteme), einschließlich der in Bildelementen gespeicherten ursprünglichen Dateinamen beziehungsweise Dateipfade;
+-	Änderungen der jeweils bearbeitenden Person;
+-	flüchtige Live-Informationen der bearbeitenden Person: entstehender Strich, Formvorschau, Laserpointer, Lage und Einstellungen der Konstruktionswerkzeuge sowie die aktuell angezeigte Seite;
+-	Anzeigename, Plattform (zum Beispiel Android oder Windows), Rolle und Verbindungsstatus der Teilnehmenden.
+
+Nicht freigegebene Seiten und Ordner werden nicht übertragen. Zoom und Bildausschnitt bleiben auf dem jeweiligen Gerät.
+
+Den Anzeigenamen kannst du frei wählen. Unter Windows und macOS ist er anfangs der Gerätename, auf anderen Plattformen „GeometrySketch“. Enthält dein Gerätename deinen Namen, kannst du einen anderen Anzeigenamen festlegen.
+
+### Sichtbarkeit im Netzwerk
+Damit Sitzungen gefunden werden können, kündigt der Host sie im lokalen Netzwerk an (mDNS/Bonjour). Die Ankündigung enthält den Sitzungsnamen, den Anzeigenamen des Hosts, eine zufällige Sitzungskennung sowie IP-Adresse und Port. Sie ist für alle Geräte im selben Netzwerk sichtbar, solange die Sitzung läuft.
+
+Der QR-Code und die angezeigte Einladung enthalten zusätzlich die IP-Adressen des Hosts und einen kurzlebigen Einladungscode. Wer den QR-Code sieht, kann damit eine Beitrittsanfrage stellen.
+
+### Schutz der Übertragung
+Ein Beitritt erfordert den Einladungscode und – sofern der Host die automatische Freigabe nicht eingeschaltet hat – die Bestätigung durch den Host. Nach dem Beitritt werden alle Nachrichten verschlüsselt und gegen Veränderung geschützt. Beim Verbindungsaufbau werden Anzeigename und Plattform des beitretenden Geräts unverschlüsselt übertragen. Kein Verfahren bietet vollständige Sicherheit; nutze die Zusammenarbeit daher möglichst nur in vertrauenswürdigen Netzwerken und lass die automatische Freigabe ausgeschaltet.
+
+### Kopien auf anderen Geräten
+Teilnehmende speichern die freigegebenen Inhalte als Dokument auf ihrem Gerät oder fügen sie in ein bestehendes Dokument ein. Diese Kopien bleiben nach dem Ende der Sitzung bei ihnen erhalten; der Host hat darauf keinen Einfluss. Gib daher nur Inhalte frei, die die Teilnehmenden sehen und behalten dürfen, insbesondere keine vertraulichen Schülerdaten.
+
+Wer in einer Sitzung Inhalte mit personenbezogenen Daten anderer Personen freigibt, muss selbst sicherstellen, dass dies zulässig ist, zum Beispiel nach den Vorgaben der Schule.
+
+### Lokal gespeicherte Daten
+Für die Zusammenarbeit speichert die App lokal:
+-	eine zufällige, nur für die Zusammenarbeit verwendete Gerätekennung und deinen Anzeigenamen;
+-	während einer Teilnahme: Zugangsdaten zur Wiederverbindung, den Synchronisationsstand, noch nicht vom Host bestätigte Änderungen und den Speicherort des Sitzungsdokuments. Diese Angaben werden beim Verlassen, beim Entfernen aus der Sitzung oder bei deren Ende gelöscht. Sind sie älter als 12 Stunden, werden sie beim nächsten App-Start gelöscht und nicht mehr verwendet;
+-	gegebenenfalls Sicherungskopien von Änderungen, die nicht synchronisiert werden konnten, als Dokument im Dokumentenordner.
+
+### Berechtigungen
+Die Funktion benötigt Zugriff auf das lokale Netzwerk. Zum Scannen eines QR-Codes (Android und iOS) wird die Kamera verwendet. Das Kamerabild wird nur auf dem Gerät ausgewertet und nicht gespeichert. Statt des QR-Codes kannst du auch Adresse und Einladungscode eingeben.
+
+### QR-Scanner unter Android: Google ML Kit
+Unter Android erkennt die App QR-Codes mit Google ML Kit. Die Auswertung des Kamerabildes erfolgt vollständig auf dem Gerät; Bilder und erkannte Inhalte werden nicht an Google gesendet.
+
+Bei der Nutzung kann ML Kit jedoch Google-Server kontaktieren, etwa für Fehlerbehebungen und Modellaktualisierungen, und Metriken zu Leistung und Nutzung an Google übermitteln. Dazu gehören insbesondere Geräteinformationen (Hersteller, Modell, Betriebssystemversion), Paketname und Version der App, eine installationsbezogene Kennung, Leistungswerte, Konfiguration, Ereignistypen und Fehlercodes. Google nutzt diese Daten, um die Leistung zu messen, Fehler zu beheben, ML Kit zu verbessern und Missbrauch zu erkennen. Eine Verarbeitung außerhalb der EU beziehungsweise des Europäischen Wirtschaftsraums, insbesondere in den USA, ist möglich.
+
+Weitere Informationen:
+-	**ML Kit:** https://developers.google.com/ml-kit/terms
+-	**Google:** https://policies.google.com/privacy?hl=de
+
+Unter iOS verwendet der QR-Scanner die Erkennungsfunktion des Betriebssystems.
+
+### Rechtsgrundlagen
+Die Verarbeitung im Rahmen der Live-Zusammenarbeit dient der Bereitstellung der von dir genutzten Funktion; Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. b DSGVO. Die Übermittlung von ML-Kit-Metriken an Google beruht auf Art. 6 Abs. 1 Buchst. f DSGVO; das berechtigte Interesse besteht in der Bereitstellung einer zuverlässigen QR-Code-Erkennung.
+
+## 6) In-App-Käufe und Abonnements
 Kostenpflichtige Funktionen können, abhängig von Plattform und Verfügbarkeit, über den jeweiligen Store erworben oder abonniert werden:
 
 -	**Google Play** auf Android;
@@ -94,7 +148,7 @@ Zur Steuerung und zeitlichen Begrenzung automatischer Bewertungsanfragen speiche
 
 Wenn du eine Bewertung abgibst, verarbeitet der jeweilige Store insbesondere die Sternebewertung und einen gegebenenfalls eingegebenen Rezensionstext sowie gegebenenfalls Angaben zu deinem Store-Konto. Bewertungen können je nach Store und Einstellung öffentlich erscheinen oder dem Anbieter über die Store-Verwaltung zugänglich sein. Die App erhält vom Store keine Rückmeldung darüber, ob oder welche Bewertung du abgegeben hast. Für die Verarbeitung, Veröffentlichung und Löschung der Bewertung gelten die Datenschutzhinweise und Funktionen des jeweiligen Stores.
 
-## 6) Schullizenzen
+## 7) Schullizenzen
 Schullizenzen werden außerhalb der In-App-Kaufsysteme direkt beim Anbieter angefragt und erworben.
 Für Anfrage, Angebot, Rechnungsstellung und Bereitstellung der Lizenz werden insbesondere folgende Angaben verarbeitet:
 -	Name des Ansprechpartners;
@@ -113,28 +167,28 @@ Die bereitgestellte Lizenzdatei wird nach dem Import lokal auf dem Gerät anhand
 
 Wenn eine Schule die Lizenzdatei an berechtigte Personen weitergibt, können darin enthaltene Angaben für diese Personen zugänglich sein. Die Datei sollte daher nur im vorgesehenen berechtigten Personenkreis weitergegeben werden.
 
-## 7) Support und Kontaktaufnahme
+## 8) Support und Kontaktaufnahme
 Wenn du den Anbieter per E-Mail kontaktierst, werden deine E-Mail-Adresse, der Inhalt deiner Nachricht und von dir übermittelte Anhänge zur Bearbeitung der Anfrage verarbeitet.
 
 Eine Kontaktaufnahme ist freiwillig. Sende möglichst nur die für deine Anfrage erforderlichen Informationen und keine unnötigen personenbezogenen Daten, insbesondere keine vertraulichen Schülerdaten.
 
 Die Verarbeitung erfolgt je nach Anliegen auf Grundlage von Art. 6 Abs. 1 Buchst. b DSGVO oder Art. 6 Abs. 1 Buchst. f DSGVO. Das berechtigte Interesse besteht in der Bearbeitung von Anfragen und der Unterstützung bei der Nutzung der App.
 
-## 8) Statistische Informationen und Diagnosedaten
+## 9) Statistische Informationen und Diagnosedaten
 Betriebssystem- und Store-Anbieter können im Rahmen ihrer eigenen Dienste Informationen über Installation, Geräte, Nutzung ihrer Plattform und technische Fehler verarbeiten. Dies hängt unter anderem von Plattform, Systemeinstellungen und den jeweiligen Datenschutzoptionen ab.
 
-Sie können dem App-Anbieter statistische Auswertungen oder technische Fehlerberichte bereitstellen. Die App selbst enthält keinen eigenen Dienst zur automatischen Übermittlung von Zeichnungen oder Dokumenten als Diagnosedaten an den Anbieter.
+Sie können dem App-Anbieter statistische Auswertungen oder technische Fehlerberichte bereitstellen. Die App selbst enthält keinen eigenen Dienst zur automatischen Übermittlung von Zeichnungen oder Dokumenten als Diagnosedaten an den Anbieter. Zu den Metriken von Google ML Kit beim QR-Scan unter Android siehe Abschnitt 5.
 
 Für die Datenerhebung durch die Plattformanbieter gelten deren Datenschutzhinweise.
 
-## 9) Externe Links und Dienste
+## 10) Externe Links und Dienste
 Die App kann auf externe Webseiten oder Anwendungen verweisen, beispielsweise auf GitHub, Store-Seiten oder soziale Netzwerke.
 
 Beim Öffnen eines solchen Links können beim jeweiligen Betreiber unter anderem IP-Adresse, Browser- oder Geräteinformationen sowie gegebenenfalls Kontoinformationen verarbeitet werden. Für diese Verarbeitung ist der jeweilige Betreiber verantwortlich.
 
 Je nach Anbieter kann eine Verarbeitung außerhalb der EU beziehungsweise des Europäischen Wirtschaftsraums stattfinden. Informationen über Empfänger, Verarbeitungsorte und gegebenenfalls verwendete Übermittlungsgarantien findest du in den Datenschutzhinweisen des betreffenden Dienstes.
 
-## 10) Speicherdauer und Löschung
+## 11) Speicherdauer und Löschung
 Lokal gespeicherte Dokumente und Exportdateien bleiben grundsätzlich erhalten, bis du sie löschst oder der jeweilige Speicherort sie entfernt. App-Einstellungen und lokal gespeicherte Lizenzinformationen können durch Aktualisierung, Entfernung einer Lizenz oder Löschung der App-Daten geändert beziehungsweise entfernt werden.
 
 Die Deinstallation entfernt nicht zwingend alle Dateien. Selbst gespeicherte Exporte, Dateien in externen Ordnern und Sicherungskopien können bestehen bleiben und müssen gegebenenfalls separat gelöscht werden.
@@ -145,7 +199,7 @@ Vertrags-, Rechnungs- und Zahlungsunterlagen werden für die jeweils geltenden g
 
 Für Daten bei Stores, Cloud-, Backup- und Zahlungsdiensten gelten deren eigene Aufbewahrungs- und Löschregelungen.
 
-## 11) Deine Rechte
+## 12) Deine Rechte
 Soweit die gesetzlichen Voraussetzungen vorliegen, hast du gegenüber dem jeweiligen Verantwortlichen insbesondere das Recht auf:
 -	Auskunft über deine personenbezogenen Daten;
 -	Berichtigung unrichtiger Daten;
@@ -162,5 +216,5 @@ Anfragen zur Datenverarbeitung durch den Anbieter von GeometrySketch kannst du a
 
 Auf ausschließlich lokal gespeicherte Inhalte deiner App hat der Anbieter keinen direkten Zugriff.
 
-# 12) Änderungen dieser Datenschutzhinweise
+## 13) Änderungen dieser Datenschutzhinweise
 Diese Datenschutzhinweise werden bei Bedarf aktualisiert, beispielsweise wenn sich Funktionen oder Datenverarbeitungen ändern. Daher empfiehlt es sich, diese Seite regelmäßig auf Änderungen zu prüfen. Änderungen treten mit ihrer Veröffentlichung in Kraft.
