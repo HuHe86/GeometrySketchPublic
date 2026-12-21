@@ -52,6 +52,32 @@ Vordergrund bleiben.
    ein VPN möglicherweise nicht; dann die VPN-Adresse und den angezeigten Port
    des Hosts manuell eingeben.
 
+## Für Administratorinnen und Administratoren
+
+- **Sitzungsverbindung:** Jedes teilnehmende Gerät baut eine TCP-Verbindung zum
+  Host auf. Der Host verwendet bevorzugt Port **47820**. Ist dieser belegt,
+  wählt die App einen anderen freien Port; maßgeblich ist der beim Host
+  angezeigte Port. Der Rückverkehr auf bestehenden Verbindungen muss erlaubt
+  sein. Direkte Verbindungen zwischen den teilnehmenden Geräten sind für die
+  Sitzung nicht erforderlich.
+- **Client-Isolation und Firewall:** Falls unterstützt, eine gezielte
+  Ausnahme für die Verbindung der teilnehmenden Geräte zum Host einrichten.
+  Auch die Firewall auf dem Host muss eingehende Verbindungen auf dem
+  angezeigten Port erlauben. Freigaben möglichst auf die benötigten Geräte
+  und Netze beschränken: Der Host lauscht auf allen IPv4-Schnittstellen.
+  Eine Firewall-Regel allein genügt nicht, wenn der Access Point die
+  Verbindung weiterhin durch Client-Isolation blockiert.
+- **Automatische Suche (optional):** mDNS/Bonjour verwendet UDP-Port **5353**
+  und den Diensttyp `_gsketch._tcp`. Multicast muss im betreffenden Netzwerk
+  funktionieren; über Subnetzgrenzen hinweg ist die Suche nicht automatisch
+  verfügbar. Ohne Suche ist der Beitritt per QR-Code oder manueller
+  Host-Adresse und Port möglich, sofern die TCP-Verbindung erlaubt ist.
+- **Verbindung prüfen:** Bei laufender Sitzung kann auf einem Windows-Client
+  beispielsweise `Test-NetConnection -ComputerName 192.168.0.10 -Port 47820`
+  ausgeführt werden. IP-Adresse und Port durch die beim Host angezeigten
+  Werte ersetzen. `TcpTestSucceeded: True` bestätigt nur die TCP-Erreichbarkeit,
+  nicht die automatische Suche oder einen erfolgreichen Sitzungsbeitritt.
+
 ## Was wird geteilt?
 
 Der Host legt fest, welche Seiten und Ordner geteilt werden. Nicht

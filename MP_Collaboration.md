@@ -47,6 +47,30 @@ should keep GeometrySketch open in the foreground.
    reachable. Automatic discovery may not work over a VPN; enter the host's
    VPN address and displayed port manually in that case.
 
+## For network administrators
+
+- **Session connection:** Each participant device initiates a TCP connection
+  to the host. The host prefers port **47820**. If it is occupied, the app
+  selects another free port; use the port displayed by the host. Return traffic
+  on established connections must be allowed. Direct connections between
+  participant devices are not required for the session.
+- **Client isolation and firewall:** If supported, configure a specific
+  exception allowing participant devices to reach the host. The host's
+  firewall must also allow inbound connections on the displayed port. Restrict
+  access to the necessary devices and networks where possible: the host listens
+  on all IPv4 interfaces. A firewall rule alone is not sufficient if the access
+  point still blocks the connection through client isolation.
+- **Automatic discovery (optional):** mDNS/Bonjour uses UDP port **5353**
+  and service type `_gsketch._tcp`. Multicast must work on the network;
+  discovery is not automatically available across subnets. Without discovery,
+  participants can use the QR code or manually enter the host address and
+  port, provided the TCP connection is allowed.
+- **Test the connection:** While the session is running, a Windows client can
+  run `Test-NetConnection -ComputerName 192.168.0.10 -Port 47820`, replacing
+  the address and port with those displayed by the host. A `True` result for
+  `TcpTestSucceeded` confirms TCP reachability only, not automatic discovery or
+  a successful session join.
+
 ## What is shared?
 
 The host chooses which pages and folders to share. Unshared pages remain
