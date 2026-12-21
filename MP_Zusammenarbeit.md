@@ -1,6 +1,8 @@
 
 # Live-Zusammenarbeit in GeometrySketch
 
+*Stand: 21.12.2026*
+
 Mit der Live-Zusammenarbeit können mehrere Personen ein Dokument gemeinsam
 ansehen und bearbeiten. Ein Gerät startet die Sitzung als **Host**. Alle
 Teilnehmenden sehen Änderungen; bearbeiten kann immer nur eine Person.

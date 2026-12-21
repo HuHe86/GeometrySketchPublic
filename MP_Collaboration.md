@@ -1,6 +1,8 @@
 
 # Live collaboration in GeometrySketch
 
+*Last updated: 21 December 2026*
+
 Live collaboration lets several people view and edit a document together. One
 device starts the session as the **host**. Everyone can see changes, but only
 one person can edit at a time. The host decides who can join and who can edit.
