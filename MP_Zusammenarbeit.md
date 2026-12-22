@@ -19,6 +19,10 @@ Der Host entscheidet, wer beitreten und wer bearbeiten darf.
 
 Es wird kein Benutzerkonto oder Cloud-Dienst benötigt.
 
+Die Live-Zusammenarbeit ist eine Pro-Funktion und auch mit einer gültigen
+Schullizenz verfügbar. Der Button ist standardmäßig oben rechts in der
+Menüleiste angeheftet; seine Position lässt sich im Layout-Editor ändern.
+
 ## Sitzung starten und beitreten
 
 1. Öffne das Dokument und starte in GeometrySketch eine Zusammenarbeit.

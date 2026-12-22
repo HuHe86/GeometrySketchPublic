@@ -17,6 +17,10 @@ one person can edit at a time. The host decides who can join and who can edit.
 
 No account or cloud service is required.
 
+Live collaboration is a Pro feature and is also available with a valid school
+license. By default, its button is pinned to the top-right of the toolbar; you
+can change its position in the toolbar layout editor.
+
 ## Start or join a session
 
 1. Open a document and start a collaboration session in GeometrySketch. Choose
