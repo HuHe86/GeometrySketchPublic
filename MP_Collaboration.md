@@ -1,7 +1,7 @@
 
 # Live collaboration in GeometrySketch
 
-*Last updated: 21 December 2026*
+*Last updated: 22 December 2026*
 
 Live collaboration lets several people view and edit a document together. One
 device starts the session as the **host**. Everyone can see changes, but only
@@ -11,6 +11,8 @@ one person can edit at a time. The host decides who can join and who can edit.
 
 - GeometrySketch on every device, preferably the same current version.
 - A local network where the devices can reach each other.
+- The number of participants that can collaborate reliably depends on the
+  performance of the devices and the network.
 - Local network access or a firewall exception when prompted by your device.
 
 No account or cloud service is required.
@@ -42,9 +44,9 @@ should keep GeometrySketch open in the foreground.
    the address and code manually.
 4. Guest and school Wi-Fi may prevent devices from connecting to each other
    using **client isolation**. A manual address or QR code cannot bypass this
-   restriction. Ask the network administrator to allow communication between
-   the devices, or use another suitable network. Access to the TCP port shown
-   by the host must be allowed.
+   restriction. Ask the network administrator to allow connections to the host
+   or exempt the host device from client isolation, or use another suitable
+   network. Access to the TCP port shown by the host must be allowed.
 5. A VPN is only an option if it connects the devices and the host's port is
    reachable. Automatic discovery may not work over a VPN; enter the host's
    VPN address and displayed port manually in that case.
@@ -58,10 +60,12 @@ should keep GeometrySketch open in the foreground.
   participant devices are not required for the session.
 - **Client isolation and firewall:** If supported, configure a specific
   exception allowing participant devices to reach the host. The host's
-  firewall must also allow inbound connections on the displayed port. Restrict
-  access to the necessary devices and networks where possible: the host listens
-  on all IPv4 interfaces. A firewall rule alone is not sufficient if the access
-  point still blocks the connection through client isolation.
+  device may also need to be exempted from client isolation, depending on the
+  access point. The host firewall must also allow inbound connections on the
+  displayed port. Restrict access to the necessary devices and networks where
+  possible: the host listens on all IPv4 interfaces. A firewall rule alone is
+  not sufficient if the access point still blocks the connection through
+  client isolation.
 - **Automatic discovery (optional):** mDNS/Bonjour uses UDP port **5353**
   and service type `_gsketch._tcp`. Multicast must work on the network;
   discovery is not automatically available across subnets. Without discovery,

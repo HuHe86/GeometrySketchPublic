@@ -1,7 +1,7 @@
 
 # Live-Zusammenarbeit in GeometrySketch
 
-*Stand: 21.12.2026*
+*Stand: 22.12.2026*
 
 Mit der Live-Zusammenarbeit können mehrere Personen ein Dokument gemeinsam
 ansehen und bearbeiten. Ein Gerät startet die Sitzung als **Host**. Alle
@@ -12,6 +12,8 @@ Der Host entscheidet, wer beitreten und wer bearbeiten darf.
 
 - GeometrySketch auf allen Geräten, möglichst in derselben aktuellen Version.
 - Ein lokales Netzwerk, in dem sich die Geräte gegenseitig erreichen können.
+- Die Anzahl der Teilnehmenden, die zuverlässig mitarbeiten können, hängt von
+  der Leistung der Geräte und des Netzwerks ab.
 - Die Berechtigung für den Zugriff auf das lokale Netzwerk bzw. eine
   Firewall-Freigabe, wenn das Betriebssystem danach fragt.
 
@@ -47,7 +49,8 @@ Vordergrund bleiben.
 4. Gäste- und Schul-WLANs verhindern durch **Client-Isolation** manchmal
    Verbindungen zwischen Geräten. Eine manuelle Adresse oder ein QR-Code
    umgeht diese Sperre nicht. Bitte die Netzwerkverwaltung, die Kommunikation
-   zwischen den Geräten zu erlauben, oder verwende ein geeignetes anderes WLAN.
+   zum Host zu erlauben und das Host-Gerät gegebenenfalls von der
+   Client-Isolation auszunehmen, oder verwende ein geeignetes anderes WLAN.
    Der Zugriff auf den beim Host angezeigten TCP-Port muss erlaubt sein.
 5. Ein VPN ist nur eine Möglichkeit, wenn es die Geräte miteinander verbindet
    und der Host-Port erreichbar ist. Die automatische Suche funktioniert über
@@ -64,9 +67,11 @@ Vordergrund bleiben.
   Sitzung nicht erforderlich.
 - **Client-Isolation und Firewall:** Falls unterstützt, eine gezielte
   Ausnahme für die Verbindung der teilnehmenden Geräte zum Host einrichten.
-  Auch die Firewall auf dem Host muss eingehende Verbindungen auf dem
-  angezeigten Port erlauben. Freigaben möglichst auf die benötigten Geräte
-  und Netze beschränken: Der Host lauscht auf allen IPv4-Schnittstellen.
+  Je nach Access Point muss das Host-Gerät zusätzlich von der Client-Isolation
+  ausgenommen werden. Auch die Firewall auf dem Host muss eingehende
+  Verbindungen auf dem angezeigten Port erlauben. Freigaben möglichst auf die
+  benötigten Geräte und Netze beschränken: Der Host lauscht auf allen
+  IPv4-Schnittstellen.
   Eine Firewall-Regel allein genügt nicht, wenn der Access Point die
   Verbindung weiterhin durch Client-Isolation blockiert.
 - **Automatische Suche (optional):** mDNS/Bonjour verwendet UDP-Port **5353**
