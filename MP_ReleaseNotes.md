@@ -1,13 +1,17 @@
 # Release Notes
 
-*Updated on 12/16/2026*
+*Updated on 12/22/2026*
 
 ## Roadmap
 - Simplified set square
 - Improved palm rejection
 - Presentation mode
-- Real-time collaboration
 
+## Version 0.0.15
+- Live collaboration with permission management
+- Manual data backup with automatic reminders
+- Bug fixes
+- 
 ## Version 0.0.14
 - App-Review-Service added
 
