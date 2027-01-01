@@ -1,10 +1,15 @@
 # Versionshinweise
 
-*Aktualisiert am 22.12.2026*
+*Aktualisiert am 01.01.2027*
 
 ## Roadmap
 - Vereinfachtes Geodreieck
-- Verbesserung PalmRejection
+- Weitere Schablonen und Werkzeuge
+- Umblätterbutton um zur nächsten Seite zu gehen (optische Überblendung)
+- Externe Webinhalte einbinden (iFrame, HTML, Webview)
+- Funktionsplotter
+- Bleistift bzw. Buntstift
+- Weitere Papiertypen (Grundschule)
 - Präsentationsmodus
 
 ## Version 0.0.15
