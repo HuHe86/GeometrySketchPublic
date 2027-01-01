@@ -1,10 +1,15 @@
 # Release Notes
 
-*Updated on 12/22/2026*
+*Updated on 01/01/2027*
 
 ## Roadmap
 - Simplified set square
-- Improved palm rejection
+- More templates and tools
+- Page-turn button to go to the next page (visual transition)
+- Embed external web content (iFrame, HTML, Webview)
+- Function plotter
+- Pencil or colored pencil
+- More paper types (elementary school)
 - Presentation mode
 
 ## Version 0.0.15
